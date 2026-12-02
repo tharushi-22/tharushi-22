@@ -10,16 +10,7 @@
 <h3 align="left">About me:</h3>
 
 - 🎓 Undergraduate at **SLIIT**
-- 🌱 Currently learning **MERN stack**
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/tharushi-gallage-6aa950356" target="blank">
-    <img src="https://img.icons8.com/color/96/0077B5/linkedin.png" alt="LinkedIn" height="50" width="50" />
-  </a>
-</p>
+- 🌱 Currently learning **Flutter**
 
 ---
 
